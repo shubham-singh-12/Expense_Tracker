@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - FinTrack Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./register.css">
+</head>
+
+<body>
+
+    <!-- =========================================================== MAIN REGISTRATION CARD =========================================================== -->
+    <div class="card">
+        <h1 class="card-title">Create Account</h1>
+        <p class="card-sub">Join FinTrack Pro</p>
+        <div class="err-box" id="errBox"></div>
+        <div class="form-group">
+            <label>Choose a Username</label>
+            <input type="text" id="uname" autocomplete="off">
+        </div>
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="upass">
+        </div>
+
+        <!-- ==================== Register Button ==================== -->
+        <button class="btn-register" onclick="doRegister()">Register</button>
+
+        <!-- ==================== Create Account ==================== -->
+        <div class="card-footer">Already have an account? <a href="../index.html">Login here</a></div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="./register.js"></script>
+</body>
+
+</html>
